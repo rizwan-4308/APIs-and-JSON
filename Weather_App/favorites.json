@@ -1,0 +1,20 @@
+[
+    {
+        "city": "Hyderabad",
+        "country": "IN",
+        "last_temp": 29.23,
+        "added_at": "2026-01-29 14:40:06"
+    },
+    {
+        "city": "Istanbul",
+        "country": "TR",
+        "last_temp": 14.53,
+        "added_at": "2026-01-29 14:40:37"
+    },
+    {
+        "city": "London",
+        "country": "GB",
+        "last_temp": 3.88,
+        "added_at": "2026-01-29 14:41:20"
+    }
+]
